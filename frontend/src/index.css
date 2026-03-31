@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: #0A0B0F;
+    color: #E2E8F0;
+    font-family: 'DM Sans', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::-webkit-scrollbar { width: 4px; height: 4px; }
+  ::-webkit-scrollbar-track { background: #0F1117; }
+  ::-webkit-scrollbar-thumb { background: #252840; border-radius: 2px; }
+  ::-webkit-scrollbar-thumb:hover { background: #4F9CF9; }
+}
+
+@layer components {
+  .glass {
+    background: rgba(22, 24, 34, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+  .glass-hover {
+    transition: all 0.2s ease;
+  }
+  .glass-hover:hover {
+    background: rgba(30, 33, 48, 0.8);
+    border-color: rgba(79,156,249,0.2);
+    transform: translateY(-1px);
+  }
+  .neon-text { color: #4F9CF9; }
+  .gradient-text {
+    background: linear-gradient(135deg, #4F9CF9, #9B5CF6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .dot-live {
+    width: 8px; height: 8px;
+    background: #06D6A0;
+    border-radius: 50%;
+    animation: livePulse 2s ease infinite;
+  }
+}
+
+@keyframes livePulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(6,214,160,0.5); }
+  50% { box-shadow: 0 0 0 6px rgba(6,214,160,0); }
+}
+
+.card-enter {
+  animation: cardEnter 0.35s cubic-bezier(0.34,1.56,0.64,1) forwards;
+}
+@keyframes cardEnter {
+  from { opacity: 0; transform: translateY(16px) scale(0.96); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}

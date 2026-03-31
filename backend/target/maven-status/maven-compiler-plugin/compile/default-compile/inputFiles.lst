@@ -1,0 +1,13 @@
+C:\Users\navee\Downloads\emotion-dashboard\emotion-dashboard\backend\src\main\java\com\emotiondetect\service\EmotionAnalysisService.java
+C:\Users\navee\Downloads\emotion-dashboard\emotion-dashboard\backend\src\main\java\com\emotiondetect\model\TelegramMember.java
+C:\Users\navee\Downloads\emotion-dashboard\emotion-dashboard\backend\src\main\java\com\emotiondetect\service\TelegramBotService.java
+C:\Users\navee\Downloads\emotion-dashboard\emotion-dashboard\backend\src\main\java\com\emotiondetect\repository\TelegramMemberRepository.java
+C:\Users\navee\Downloads\emotion-dashboard\emotion-dashboard\backend\src\main\java\com\emotiondetect\model\Message.java
+C:\Users\navee\Downloads\emotion-dashboard\emotion-dashboard\backend\src\main\java\com\emotiondetect\model\TelegramGroup.java
+C:\Users\navee\Downloads\emotion-dashboard\emotion-dashboard\backend\src\main\java\com\emotiondetect\EmotionDetectionApplication.java
+C:\Users\navee\Downloads\emotion-dashboard\emotion-dashboard\backend\src\main\java\com\emotiondetect\repository\TelegramGroupRepository.java
+C:\Users\navee\Downloads\emotion-dashboard\emotion-dashboard\backend\src\main\java\com\emotiondetect\service\DashboardService.java
+C:\Users\navee\Downloads\emotion-dashboard\emotion-dashboard\backend\src\main\java\com\emotiondetect\controller\DashboardController.java
+C:\Users\navee\Downloads\emotion-dashboard\emotion-dashboard\backend\src\main\java\com\emotiondetect\config\WebSocketConfig.java
+C:\Users\navee\Downloads\emotion-dashboard\emotion-dashboard\backend\src\main\java\com\emotiondetect\repository\MessageRepository.java
+C:\Users\navee\Downloads\emotion-dashboard\emotion-dashboard\backend\src\main\java\com\emotiondetect\config\SecurityConfig.java
