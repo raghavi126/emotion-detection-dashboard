@@ -13,6 +13,7 @@ com\emotiondetect\service\EmotionAnalysisService$EmotionResult.class
 com\emotiondetect\model\TelegramGroup$TelegramGroupBuilder.class
 com\emotiondetect\model\Message.class
 com\emotiondetect\service\DashboardService$CountSupplier.class
+com\emotiondetect\service\EmotionAnalysisService$1.class
 com\emotiondetect\model\Message$SentimentLabel.class
 com\emotiondetect\EmotionDetectionApplication.class
 com\emotiondetect\model\TelegramMember.class
