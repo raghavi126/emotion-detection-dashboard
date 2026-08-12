@@ -141,6 +141,7 @@ public class EmotionAnalysisService {
         NEGATION_PHRASES.put("don't feel bad", Message.EmotionLabel.HAPPINESS);
         NEGATION_PHRASES.put("doesn't feel bad", Message.EmotionLabel.HAPPINESS);
         NEGATION_PHRASES.put("not feeling bad", Message.EmotionLabel.HAPPINESS);
+        NEGATION_PHRASES.put("not happy", Message.EmotionLabel.SADNESS);
         NEGATION_PHRASES.put("not good", Message.EmotionLabel.SADNESS);
         NEGATION_PHRASES.put("not great", Message.EmotionLabel.SADNESS);
         NEGATION_PHRASES.put("not happy", Message.EmotionLabel.SADNESS);
